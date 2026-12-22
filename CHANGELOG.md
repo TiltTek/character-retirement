@@ -6,6 +6,13 @@ All notable changes to `tilttek/character-retirement` will be documented in this
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-22
+
+### Security
+
+- The refusal to end a character that already ended no longer names the campaign it ended in, which may be another
+  table's.
+
 ## 0.1.1-alpha - 2026-12-08
 
 ### Security

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=1547efee0d661dc0bf772b0f32d336b23801b4d75f797acb16c3c6cacf1ea381 -->
+<!-- phil-dev source-sha256=0ff6bada94a59bd02d288e95f6a90dfe82e4ec0312cde8f037fdf6011c669b47 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,14 @@ Tous les changements notables de `tilttek/character-retirement` seront consigné
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-22
+
+### Sécurité
+
+- Le refus de mettre fin à un personnage déjà terminé ne nomme plus la campagne où il s'est terminé, qui peut être celle
+  d'une autre table.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
